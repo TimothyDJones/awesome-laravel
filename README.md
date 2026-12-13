@@ -242,6 +242,7 @@ A curated list of delightful [Laravel](http://laravel.com/) PHP framework [packa
 - [Paypal IPN](https://github.com/logicalgrape/paypal-ipn-laravel) - Package for a listener and processor for [Paypal IPN](https://developer.paypal.com/docs/classic/ipn/gs_IPN/) responses.
 - [SCart](https://s-cart.org/) - Full-featured e-commerce platform intended to be easy for non-technical users to install and maintain, built on Laravel. \[09/11/2020\]
 - [Vanilo](https://vanilo.io/) - Basic (catalog, clients, cart, orders) e-commerce toolkit/framework for Laravel [built along the principles of Laravel itself](https://medium.com/@attilafulop/e-commerce-platform-for-laravel-c09a2bcfe8c6). \[08/17/2017\] 
+- [Caravel Pay for Laravel](https://github.com/caravelpay/caravel-laravel) - MIT Laravel package for hosted card, Apple Pay, Google Pay, PayPal, and Venmo checkouts with HMAC-SHA256 verified webhooks and direct Polygon USDC payouts (2% Caravel fee on top of card provider fees). \[12/13/2026\]
 
 ### GIS/Mapping
 - [GeocoderLaravel](http://geocoder-php.org/GeocoderLaravel/) - Laravel package for the well-documented and supported [GeocoderPHP](http://geocoder-php.org/Geocoder/) library.
